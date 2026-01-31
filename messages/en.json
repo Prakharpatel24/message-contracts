@@ -1,0 +1,4 @@
+{
+    "AUTH.INVALID_CREDENTIALS": "Invalid email or password",
+    "WALLET.INSUFFICIENT_BALANCE": "Insufficient wallet balance"
+}

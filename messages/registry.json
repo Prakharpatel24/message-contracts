@@ -1,0 +1,10 @@
+{
+    "AUTH.INVALID_CREDENTIALS": {
+        "description": "User provided incorrect email or password",
+        "severity": "error"
+    },
+    "WALLET.INSUFFICIENT_BALANCE": {
+        "description": "User attempted a payment without enough balance",
+        "severity": "error"
+    }
+}
